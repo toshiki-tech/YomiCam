@@ -9,9 +9,12 @@ import SwiftUI
 
 @main
 struct YomiCamApp: App {
+    @StateObject private var appViewModel = AppViewModel()
+
     var body: some Scene {
         WindowGroup {
             ContentView()
+                .environmentObject(appViewModel)
         }
     }
 }
